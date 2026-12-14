@@ -18,4 +18,8 @@
 
 ## Level 3 → 4 
 - Command: `cat ./-` `cd` `ls -a`
-- Takeaway: use the cd command to change the directory to the one you want, and use `-a` tag with ls to see all the files, even the ones hidden from you. 
+- Takeaway: use the cd command to change the directory to the one you want, and use `-a` tag with ls to see all the files, even the ones hidden from you.
+
+## Level 4 → 5
+- Command: `ls -a` `cat ./-`
+- Takeaway: currently stuck on parsing which one is the human readable file. Learned that you can use cat on multiple file names, now I have to decide which file contains human readable text. 
