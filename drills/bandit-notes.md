@@ -21,5 +21,13 @@
 - Takeaway: use the cd command to change the directory to the one you want, and use `-a` tag with ls to see all the files, even the ones hidden from you.
 
 ## Level 4 → 5
-- Command: `ls -a` `cat ./-`
-- Takeaway: currently stuck on parsing which one is the human readable file. Learned that you can use cat on multiple file names, now I have to decide which file contains human readable text. 
+- Command: `file <filename>` `ls -a` `cat ./-`
+- Takeaway: To classify which files are human readable files, use the file command to find the file type.
+
+## Level 5 → 6 
+- Command: `find -size <size>c`
+- Takeaway: you can use the -size flag to find files across directories with that exact size, using c for bytes. Though k, m, and G can also be used
+
+## Level 6 → 7
+- Command: `find -group <group> -user <user> -size <size>c` `cd /`
+- Takeaway: multiple find flags can be linked together for more specific finding. Use `cd /` to access var directory and find there (as specified "somewhere in the server")
