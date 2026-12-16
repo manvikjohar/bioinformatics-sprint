@@ -31,3 +31,12 @@
 ## Level 6 → 7
 - Command: `find -group <group> -user <user> -size <size>c` `cd /`
 - Takeaway: multiple find flags can be linked together for more specific finding. Use `cd /` to access var directory and find there (as specified "somewhere in the server")
+
+## Level 7 → 8
+- Command: `grep "text" <filename>`
+- Takeaway: grep can be used to locate specific words in text files.
+
+## Level 8 → 9
+- Command: `sort <filename>` `uniq -u`
+- Takeaway: uniq can be used to check for repeating files, but only checks for adjacent lines. Use alongside sort with the `|` to check for lines across the whole file, and use `-u` flag to print lines that only occur once.
+
