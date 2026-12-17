@@ -17,11 +17,11 @@
 - Takeaway: A filename with spaces can be read as separate file names. Wrapping the filename in "" or '' treats it as a single file name
 
 ## Level 3 → 4 
-- Command: `cat ./-` `cd` `ls -a`
+- Command: `cat ./-`, `cd`, `ls -a`
 - Takeaway: use the cd command to change the directory to the one you want, and use `-a` tag with ls to see all the files, even the ones hidden from you.
 
 ## Level 4 → 5
-- Command: `file <filename>` `ls -a` `cat ./-`
+- Command: `file <filename>`, `ls -a`, `cat ./-`
 - Takeaway: To classify which files are human readable files, use the file command to find the file type.
 
 ## Level 5 → 6 
@@ -29,7 +29,7 @@
 - Takeaway: you can use the -size flag to find files across directories with that exact size, using c for bytes. Though k, m, and G can also be used
 
 ## Level 6 → 7
-- Command: `find -group <group> -user <user> -size <size>c` `cd /`
+- Command: `find -group <group> -user <user> -size <size>c`, `cd /`
 - Takeaway: multiple find flags can be linked together for more specific finding. Use `cd /` to access var directory and find there (as specified "somewhere in the server")
 
 ## Level 7 → 8
@@ -40,3 +40,10 @@
 - Command: `sort <filename>` `uniq -u`
 - Takeaway: uniq can be used to check for repeating files, but only checks for adjacent lines. Use alongside sort with the `|` to check for lines across the whole file, and use `-u` flag to print lines that only occur once.
 
+## Level 9 → 10 
+- Command: `string <filename>`, `|`, `grep "text"`
+- Takeaway: string can be used to find human readable sequences in a file, and by using a pipe (`|`) you can use one line to do multiple commands (in this case using grep to filter for the exact characters needed)
+
+## Level 10 → 11 
+- Command: `base64 -d <filename>`
+- Takeaway: base64 encodes binary data or plain text into ASCII string format. The `-d` flag can be used to de-encode a file that is base64 encoded.
