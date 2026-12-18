@@ -47,3 +47,7 @@
 ## Level 10 → 11 
 - Command: `base64 -d <filename>`
 - Takeaway: base64 encodes binary data or plain text into ASCII string format. The `-d` flag can be used to de-encode a file that is base64 encoded.
+
+## Level 11 → 12 
+- Command: `tr SET1 SET2`, `echo ""`
+- Takeaway: `tr` can be used to transform strings based on the transformation rules given by the set1 to set2. You can combine multiple sets by writing them together, and a transformation sometimes requires to split the alphabet set into two, rather than one continuous ones if the order is being changed.
