@@ -51,3 +51,7 @@
 ## Level 11 → 12 
 - Command: `tr SET1 SET2`, `echo ""`
 - Takeaway: `tr` can be used to transform strings based on the transformation rules given by the set1 to set2. You can combine multiple sets by writing them together, and a transformation sometimes requires to split the alphabet set into two, rather than one continuous ones if the order is being changed.
+
+## Level 12 → 13 
+- Command: ` xxd -r data1.txt | base64`
+- Takeaway: Currently stuck on solving the whole problem, but xxd -r can be used to reverse the hexdump back into a binary file, and I'm thinking strings or base64 can be used to find the exact password. 
