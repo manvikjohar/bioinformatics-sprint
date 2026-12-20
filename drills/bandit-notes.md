@@ -54,4 +54,4 @@
 
 ## Level 12 → 13 
 - Command: ` xxd -r data1.txt | base64`
-- Takeaway: Currently stuck on solving the whole problem, but xxd -r can be used to reverse the hexdump back into a binary file, and I'm thinking strings or base64 can be used to find the exact password. 
+- Takeaway: Currently stuck on solving the whole problem, but xxd -r can be used to reverse the hexdump back into a binary file, and I'm thinking strings or base64 can be used to find the exact password. Notes for later, gzip is better for quick file compression and bzip2 is better for further compression.
